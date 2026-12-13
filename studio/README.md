@@ -38,6 +38,6 @@ The center of the 8 stays on the line from 2.74 to 6.66 seconds. At 600 dots per
 
 Run `bash cover.sh` here to make the title card in `out/cover.jpg`. It uses the same running cycle as the film. The extra font is Nimbus Roman Bold Italic from URW Base 35.
 
-The website is entirely in `../docs/`. It uses the MP4, the printable PDF and the cover directly. To watch locally, run `python3 -m http.server 8080 --bind 127.0.0.1 --directory ../docs` and visit `http://127.0.0.1:8080/`.
+The screening page is `../index.html`. It uses the MP4, printable PDF, cover and player in `../docs/`. To watch locally, run `python3 -m http.server 8080 --bind 127.0.0.1 --directory ..` and visit `http://127.0.0.1:8080/`.
 
 The folding test in `folio.py` checks a 300 dpi rendering of the PDF. It compares the jersey at the two cutoffs and inspects the remaining lanes for traces of the other runners. The physical folds depend on print scaling, paper thickness and the placement of the creases.
