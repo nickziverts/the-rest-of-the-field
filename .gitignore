@@ -1,0 +1,11 @@
+/studio/.venv/
+/studio/node_modules/
+/studio/package*.json
+/studio/*.cjs
+/studio/*.png
+/studio/*.mp4
+/studio/*.wav
+/studio/paper
+/studio/out/
+__pycache__/
+.DS_Store
